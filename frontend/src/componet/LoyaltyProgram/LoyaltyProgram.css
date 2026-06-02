@@ -1,0 +1,23 @@
+.lp-page { min-height: 100vh; background: #f6f9f7; color: #1f2d1f; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+.lp-nav { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: white; border-bottom: 1px solid #e3ede3; }
+.brand { text-decoration: none; color: #2d5016; font-weight: 800; }
+.links { display: flex; gap: 1rem; }
+.links a { text-decoration: none; color: #2b3a2b; font-weight: 600; }
+
+.lp-hero { max-width: 900px; margin: 0 auto; padding: 2.2rem 1.4rem; }
+.eyebrow { letter-spacing: 0.08em; text-transform: uppercase; color: #2d7a3f; font-weight: 800; font-size: 0.9rem; }
+.lp-hero h1 { margin: 0.4rem 0 0.6rem; font-size: 2rem; }
+.lede { color: #4b5a4b; line-height: 1.6; }
+
+.lp-content { max-width: 1100px; margin: 0 auto 2rem; padding: 0 1rem 2rem; display: flex; flex-direction: column; gap: 1rem; }
+.panel { background: white; border: 1px solid #e3ede3; border-radius: 14px; padding: 1.2rem; box-shadow: 0 8px 18px rgba(0,0,0,0.05); }
+
+.tier-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.9rem; margin-top: 0.8rem; }
+.tier-card { border: 1px solid #e3ede3; border-radius: 12px; padding: 1rem; background: #f9fbf9; }
+.tier-card h3 { margin: 0 0 0.4rem; }
+.range { margin: 0 0 0.6rem; color: #4b5a4b; font-weight: 700; }
+.tier-card ul { margin: 0; padding-left: 1.2rem; color: #2b3a2b; line-height: 1.5; }
+
+.bullets { margin: 0.4rem 0 0; padding-left: 1.2rem; line-height: 1.6; color: #2b3a2b; }
+
+@media (max-width: 768px) { .lp-nav { flex-wrap: wrap; gap: 0.5rem; } }

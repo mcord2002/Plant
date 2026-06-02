@@ -1,0 +1,725 @@
+.ai-diagnosis-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e8f5e9 100%);
+    min-height: 100vh;
+}
+
+/* Navigation */
+.navbar {
+    background: linear-gradient(135deg, #2d5016 0%, #4a7c2f 100%);
+    padding: 1rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-brand a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #c8e6c9;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Header Section */
+.ai-header {
+    background: linear-gradient(135deg, #2d5016 0%, #4a7c2f 100%);
+    color: white;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.ai-header-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.ai-header-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+}
+
+.ai-stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #c8e6c9;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+/* Main Content */
+.ai-main-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.capabilities {
+    margin: 2rem 0;
+}
+
+.capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.capability-card {
+    background: white;
+    border-radius: 14px;
+    padding: 1.1rem 1.25rem;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    display: flex;
+    gap: 0.9rem;
+    align-items: center;
+}
+
+.capability-icon {
+    font-size: 1.6rem;
+}
+
+.capability-card h3 {
+    margin: 0;
+    color: #2d5016;
+    font-size: 1rem;
+}
+
+.capability-card p {
+    margin: 0.2rem 0 0;
+    color: #5b6a5e;
+    font-size: 0.95rem;
+}
+
+/* Upload Section */
+.upload-section {
+    margin-bottom: 3rem;
+}
+
+.upload-card {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.upload-card h2 {
+    color: #2d5016;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.upload-instructions {
+    color: #666;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.upload-area {
+    border: 3px dashed #4a7c2f;
+    border-radius: 15px;
+    padding: 3rem;
+    margin-bottom: 2rem;
+    background: #f9f9f9;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.upload-area:hover {
+    border-color: #2d5016;
+    background: #e8f5e9;
+}
+
+.upload-placeholder {
+    text-align: center;
+}
+
+.upload-icon {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+}
+
+.upload-hint {
+    color: #999;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.image-preview {
+    position: relative;
+    max-width: 500px;
+}
+
+.image-preview img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-change {
+    margin-top: 1rem;
+    padding: 0.8rem 2rem;
+    background: #4a7c2f;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s;
+}
+
+.btn-change:hover {
+    background: #2d5016;
+    transform: translateY(-2px);
+}
+
+.btn-browse,
+.btn-analyze,
+.btn-history {
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin: 0.5rem;
+}
+
+.btn-browse {
+    background: #4a7c2f;
+    color: white;
+}
+
+.btn-browse:hover {
+    background: #2d5016;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-analyze {
+    background: linear-gradient(135deg, #ff6b6b, #ee5a6f);
+    color: white;
+    font-size: 1.2rem;
+    padding: 1.2rem 3rem;
+}
+
+.btn-analyze:hover:not(.loading) {
+    background: linear-gradient(135deg, #ee5a6f, #c92a2a);
+    transform: scale(1.05);
+}
+
+.btn-analyze.loading {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.btn-history {
+    background: transparent;
+    color: #4a7c2f;
+    border: 2px solid #4a7c2f;
+}
+
+.btn-history:hover {
+    background: #4a7c2f;
+    color: white;
+}
+
+/* Result Section */
+.result-section {
+    margin-bottom: 3rem;
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.result-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.result-title-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.result-header h2 {
+    color: #2d5016;
+    font-size: 2rem;
+}
+
+.result-disease-primary {
+    display: inline-block;
+    padding: 0.45rem 0.9rem;
+    border-radius: 12px;
+    background: #e8f5e9;
+    color: #2d5016;
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: 0.02em;
+    border: 1px solid #c9e6ce;
+}
+
+.result-time {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.disease-info {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    justify-content: center;
+}
+
+.disease-badge,
+.severity-badge {
+    padding: 1rem 2rem;
+    border-radius: 30px;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.care-section {
+    margin-bottom: 2rem;
+}
+
+.care-section h3 {
+    color: #2d5016;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.care-box {
+    background: #e8f5e9;
+    padding: 1.5rem;
+    border-radius: 15px;
+    border-left: 5px solid #4a7c2f;
+}
+
+.care-box p {
+    color: #333;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.remedies-section {
+    margin-bottom: 2rem;
+}
+
+.remedies-section h3 {
+    color: #2d5016;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.care-playbook {
+    margin-bottom: 2rem;
+}
+
+.care-playbook h3 {
+    color: #2d5016;
+    margin-bottom: 0.8rem;
+    font-size: 1.3rem;
+}
+
+.care-checklist {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.care-checklist li {
+    background: #e8f5e9;
+    border-left: 4px solid #4a7c2f;
+    padding: 0.75rem 0.9rem;
+    border-radius: 8px;
+    color: #394a3c;
+    font-weight: 600;
+}
+
+.remedies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.remedy-card {
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.remedy-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.remedy-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.remedy-card h4 {
+    color: #2d5016;
+    margin-bottom: 0.5rem;
+}
+
+.remedy-card p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.products-section h3 {
+    color: #2d5016;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.product-card {
+    background: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 15px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.product-card:hover {
+    border-color: #4a7c2f;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.product-card h4 {
+    color: #333;
+    margin-bottom: 0.8rem;
+}
+
+.product-price {
+    color: #4a7c2f;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
+.btn-add-cart {
+    padding: 0.6rem 1.5rem;
+    background: #4a7c2f;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-add-cart:hover {
+    background: #2d5016;
+}
+
+/* History Section */
+.history-section {
+    margin-bottom: 3rem;
+    animation: fadeIn 0.5s ease-in;
+}
+
+.history-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.history-card h2 {
+    color: #2d5016;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.no-history {
+    text-align: center;
+    padding: 3rem;
+    color: #666;
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.history-item {
+    background: #f9f9f9;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.history-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.history-image {
+    width: 100%;
+    height: 150px;
+    overflow: hidden;
+}
+
+.history-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.history-info {
+    padding: 1rem;
+}
+
+.history-disease {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.history-severity {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.history-date {
+    color: #999;
+    font-size: 0.85rem;
+}
+
+/* How It Works */
+.how-it-works {
+    margin-bottom: 3rem;
+}
+
+.how-it-works h2 {
+    color: #2d5016;
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2rem;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.step-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.step-number {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #4a7c2f;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.step-icon {
+    font-size: 3rem;
+    margin: 1rem 0;
+}
+
+.step-card h3 {
+    color: #2d5016;
+    margin-bottom: 0.8rem;
+}
+
+.step-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Disease Info Section */
+.disease-info-section {
+    margin-bottom: 3rem;
+}
+
+.disease-info-section h2 {
+    color: #2d5016;
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2rem;
+}
+
+.disease-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.disease-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.disease-card:hover {
+    transform: translateY(-5px);
+}
+
+.disease-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.disease-card h3 {
+    color: #2d5016;
+    margin-bottom: 1rem;
+}
+
+.disease-card p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.disease-tag {
+    display: inline-block;
+    background: #e8f5e9;
+    color: #4a7c2f;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* Footer */
+.ai-footer {
+    background: #2d5016;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+.ai-footer p {
+    margin: 0.5rem 0;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .ai-header-content h1 {
+        font-size: 2rem;
+    }
+
+    .ai-stats {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .upload-card {
+        padding: 1.5rem;
+    }
+
+    .disease-info {
+        flex-direction: column;
+    }
+
+    .remedies-grid,
+    .products-grid,
+    .steps-grid,
+    .disease-cards-grid {
+        grid-template-columns: 1fr;
+    }
+}
